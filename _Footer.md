@@ -3,7 +3,9 @@
 <head>
 	
 </head>
-<h4>Bienvenidos al curso de Git relizado. </h4>
+<h> 
+***
+4>Bienvenidos al curso de Git relizado. </h4>
 <body>
 
 
@@ -12,3 +14,4 @@
 <footer>Curso dictado por mysolutions</footer>
 </html>
 
+__
